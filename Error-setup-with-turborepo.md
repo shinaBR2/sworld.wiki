@@ -38,8 +38,7 @@ Here are my steps:
     },
   ```
 
-Now I can run `pnpm run dev`/`pnpm run build`
-
+Now I can run `pnpm run dev`/`pnpm run build`, the detailed commit: https://github.com/shinaBR2/shinabr2-world/commit/0b546a1a38734f7da238fe97502be2226a427e4b
 
 
 
