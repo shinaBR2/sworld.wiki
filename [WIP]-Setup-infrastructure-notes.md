@@ -8,4 +8,4 @@ I did follow the recommendation of Google for some default service accounts with
 
 The next important thing is the [default GCP resource location](https://cloud.google.com/firestore/docs/locations#default-cloud-location) since we can not change it later.
 
-The next thing is reading over all documents of Firestore and watching this awesome series: https://www.youtube.com/playlist?list=PLl-K7zZEsYLluG5MCVEzXAQ7ACZBCuZgZ
+The next thing is reading over all documents of Firestore and watching this awesome series: https://www.youtube.com/playlist?list=PLl-K7zZEsYLluG5MCVEzXAQ7ACZBCuZgZ. This awesome series made me forget that I should do this work later :D the database is later, I need to setup the infrastructure and architecture first. But again, this series is great.
