@@ -12,6 +12,7 @@ Problems occurred since I can not run `pnpm run build` or `pnpm run dev` easily 
 Assuming that I use the [Turborepo kitchen sink example](https://github.com/vercel/turbo/tree/main/examples/kitchen-sink) example.
 
 Here are my steps:
+- Remove the `pnpm-lock.yaml` and `node_modules` at the root folder, and re-install `pnpm install`
 - Create a new file `pnpm-workspace.yaml` in the root folder with the following content
   ```
   packages:
