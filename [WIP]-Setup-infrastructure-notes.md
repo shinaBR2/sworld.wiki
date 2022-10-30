@@ -8,4 +8,4 @@ I did follow the recommendation of Google for some default service accounts with
 
 The next important thing is the [default GCP resource location](https://cloud.google.com/firestore/docs/locations#default-cloud-location) since we can not change it later.
 
-Next thing is reading over all document of Firestore and watching this awesome series: https://www.youtube.com/playlist?list=PLl-K7zZEsYLluG5MCVEzXAQ7ACZBCuZgZ
+The next thing is reading over all documents of Firestore and watching this awesome series: https://www.youtube.com/playlist?list=PLl-K7zZEsYLluG5MCVEzXAQ7ACZBCuZgZ
