@@ -13,9 +13,9 @@ The next thing is reading over all documents of Firestore and watching this fant
 Here are the next steps:
 - Add Firebase to the project
 - Deploy the first dev environment site ✔️ 
-- Research to support multiple sites with Firebase hosting: https://firebase.google.com/docs/hosting/multisites
-- Structure to support multiple sites?
-- Before go live check list
+- Research to support multiple sites with Firebase hosting: https://firebase.google.com/docs/hosting/multisites ✔️ 
+- Structure to support multiple sites? ✔️ 
+- Before go-live checklist
   + https://firebase.google.com/support/guides/security-checklist?authuser=0
   + https://firebase.google.com/support/guides/launch-checklist?authuser=0
 
