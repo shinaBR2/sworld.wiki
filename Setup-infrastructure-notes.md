@@ -16,6 +16,21 @@ Here are the next steps:
 - Research to support multiple sites with Firebase hosting: https://firebase.google.com/docs/hosting/multisites ✔️ 
 - Structure to support multiple sites? ✔️ 
 
+## Integrate Firebase
+
+It was not my initial intention since I want Firebase to act as a reactjs Context provider, but after a few hours trying to add Firebase into the project which the main issue is the environment variables, I figured out some interesting things:
+- One of my workspace use [vite](https://vitejs.dev/) as a build time. In order to work with environment variables, it uses the prefix `VITE_`. This is good to avoid accidental pass the secrets into the frontend bundle.
+- Even the fact that it was the official docs from turborepo: https://turbo.build/repo/docs/handbook/dev#using-environment-variables, everything is not just simple. Because my workspace uses vite, which is a different build tool, which a different way to handle environment variables, the `process` of `process.env` when I run `pnpm run dev` will be not defined.
+- When using Vite as a build tool, in the code, I will get the environment variables by using `import.meta.env` instead of `process.env`.
+
+
+
+
+
+
+
+
+
 
 
 
