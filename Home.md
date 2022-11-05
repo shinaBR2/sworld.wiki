@@ -8,6 +8,13 @@ Steps by steps:
 - [Preparation](https://github.com/shinaBR2/shinabr2-world/wiki/Preparation)
 - [Infrastructure and architecture](https://github.com/shinaBR2/shinabr2-world/wiki/%5BWIP%5D-Setup-infrastructure-notes)
 
+# Before go-live checklist
+
+Security checklist
+- [Security checklist](https://firebase.google.com/support/guides/security-checklist?authuser=0)
+- [Launch checklist](https://firebase.google.com/support/guides/launch-checklist?authuser=0)
+- [Restric API key](https://cloud.google.com/docs/authentication/api-keys#api_key_restrictions)
+
 # Technical notes
 
 List of articles:
