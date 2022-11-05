@@ -4,7 +4,9 @@ This page is the root of all references.
 
 # Preparation
 
-https://github.com/shinaBR2/shinabr2-world/wiki/Preparation
+Steps by steps:
+- [Preparation]https://github.com/shinaBR2/shinabr2-world/wiki/Preparation
+- [Infrastructure and architecture](https://github.com/shinaBR2/shinabr2-world/wiki/%5BWIP%5D-Setup-infrastructure-notes)
 
 # Technical notes
 
