@@ -11,7 +11,7 @@ The next important thing is the [default GCP resource location](https://cloud.go
 The next thing is reading over all documents of Firestore and watching this fantastic series: https://www.youtube.com/playlist?list=PLl-K7zZEsYLluG5MCVEzXAQ7ACZBCuZgZ. This awesome series made me forget that I should do this work later :D the database is later, I need to set up the infrastructure and architecture first. But again, this series is great.
 
 Here are the next steps:
-- Prepare Firebase project
+- Prepare Firebase project ✔️ 
 - Deploy the first dev environment site ✔️ 
 - Research to support multiple sites with Firebase hosting: https://firebase.google.com/docs/hosting/multisites ✔️ 
 - Structure to support multiple sites? ✔️ 
