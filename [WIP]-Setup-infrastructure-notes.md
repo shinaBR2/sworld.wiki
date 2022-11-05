@@ -15,10 +15,7 @@ Here are the next steps:
 - Deploy the first dev environment site ✔️ 
 - Research to support multiple sites with Firebase hosting: https://firebase.google.com/docs/hosting/multisites ✔️ 
 - Structure to support multiple sites? ✔️ 
-- Before go-live checklist
-  + [Security checklist](https://firebase.google.com/support/guides/security-checklist?authuser=0)
-  + [Launch checklist](https://firebase.google.com/support/guides/launch-checklist?authuser=0)
-  + [Restric API key](https://cloud.google.com/docs/authentication/api-keys#api_key_restrictions)
+
 
 
 
