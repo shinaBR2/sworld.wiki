@@ -6,6 +6,7 @@ This page is the root of all references.
 
 Steps by steps:
 - [Preparation](https://github.com/shinaBR2/shinabr2-world/wiki/Preparation)
+- [Define roadmap](https://github.com/shinaBR2/shinabr2-world/wiki/Roadmap)
 - [Infrastructure and architecture](https://github.com/shinaBR2/shinabr2-world/wiki/Setup-infrastructure-notes)
 
 # Before go-live checklist
