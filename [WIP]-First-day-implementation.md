@@ -23,6 +23,12 @@ I will update this section after I finish and publish it into the npm registry. 
 After installing the `@mui/icons-material` in the `ui` workspace, I got the issue with "dynamic require" from the consumer workspace.
 Here is the solution: https://github.com/vitejs/vite/issues/5308#issuecomment-1010652389
 
+## TODO
 
+End of the day and here are the next things to work on:
+- Next and prev buttons should work
+- Style the widget to be the same as the design and responsive
 
+After that, deploy this version and the next things to do are:
+- Load the audio list from the database
 
