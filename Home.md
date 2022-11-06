@@ -19,4 +19,4 @@ Security checklist
 # Technical notes
 
 List of articles:
-- [Turborepo setup with pnpm issue](https://github.com/shinaBR2/shinabr2-world/wiki/Error-setup-with-turborepo)
+- [Turborepo setup with pnpm issue](https://github.com/shinaBR2/shinabr2-world/wiki/Error-setup-with-turborepo) ✔️ 
