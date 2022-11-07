@@ -26,8 +26,8 @@ Here is the solution: https://github.com/vitejs/vite/issues/5308#issuecomment-10
 ## TODO
 
 End of the day and here are the next things to work on:
-- Next and prev buttons should work
-- Style the widget to be the same as the design and responsive
+- Next and prev buttons should work ✔️ 
+- Style the widget to be the same as the design and responsive ✔️  (not really but I changed my mind, styling is structure level problem, I will need to seriously think about it later)
 
 After that, deploy this version and the next things to do are:
 - Load the audio list from the database
