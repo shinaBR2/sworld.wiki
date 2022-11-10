@@ -21,6 +21,28 @@ Things I will need to take a look:
 - https://turbo.build/blog/turbo-1-1-0#environment-variable-dependencies
 - https://github.com/vercel/turbo/discussions/320
 
+# Solution
+
+Finally, I ended up with a solution of putting the environment variables into the `apps` workspaces instead of `packages` workspaces. Even though this is not my intention by default, I have re-think about the dependency relation.
+
+Initially, my idea is to try to put the `firebase` as the dependency of `ui` workspace, not my main workspace. But it seems wrong because I use Firebase CLI to deploy, it requires some firebase-liked files in the main workspace. So firebase should be the dependency of my main workspace no matter what!
+
+Good thing I learnt from this:
+- How turbo, vite and tsup handle the environment variables
+- Vite library mode does not tree shakable at least at this moment
+- Building a library with tsup requires lots of hacks if I am going to read some environment variables especially deployment process in the CI system
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
