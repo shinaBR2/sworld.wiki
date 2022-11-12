@@ -28,9 +28,11 @@ All it does is convert all `.js` files to `.jsx` and that's exactly the thing I 
 
 After 2 hours, the admin site is up and running in my local dev. There are some errors in the console about missing some asset files, but that's fine.
 
+The missing files come from the `public` folder that I forgot to copy, and just copy all, now my admin page is totally the same as the live demo 🎉🎉🎉 Now I can close the tab of the live demo and start working on the real site. 
 
+## Authentication
 
-
+This is the next step and really important for the functionality of the site. Fortunately, I have experience with almost Authentication providers and Firebase Authentication is the easiest one. Just follow the docs!
 
 
 
