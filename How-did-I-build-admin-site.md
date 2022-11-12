@@ -36,6 +36,7 @@ This is the next step and really important for the functionality of the site. Fo
 
 For now, I just duplicate all the files that Firebase requires and that's okay since I need to release the site as soon as possible. I will back to the Firebase issue: https://github.com/shinaBR2/shinabr2-world/issues/14
 
+1 hour and everything for Authentication is completed! So excited!
 
 
 
