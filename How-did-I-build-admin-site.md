@@ -34,6 +34,8 @@ The missing files come from the `public` folder that I forgot to copy, and just 
 
 This is the next step and really important for the functionality of the site. Fortunately, I have experience with almost Authentication providers and Firebase Authentication is the easiest one. Just follow the docs!
 
+For now, I just duplicate all the files that Firebase requires and that's okay since I need to release the site as soon as possible. I will back to the Firebase issue: https://github.com/shinaBR2/shinabr2-world/issues/14
+
 
 
 
