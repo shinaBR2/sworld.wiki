@@ -34,11 +34,17 @@ The missing files come from the `public` folder that I forgot to copy, and just 
 
 This is the next step and really important for the functionality of the site. Fortunately, I have experience with almost Authentication providers and Firebase Authentication is the easiest one. Just follow the docs!
 
-For now, I just duplicate all the files that Firebase requires and that's okay since I need to release the site as soon as possible. I will back to the Firebase issue: https://github.com/shinaBR2/shinabr2-world/issues/14
+For now, I duplicate all the files that Firebase requires and that's okay since I need to release the site as soon as possible. I will go back to the Firebase issue: https://github.com/shinaBR2/shinabr2-world/issues/14
 
 1 hour and everything for Authentication is completed! So excited!
 
+## Authorization
 
+This is the next critical problem that I need to resolve obviously. Not all users will have permission to access the admin site. The solution should be using the [custom claim](https://firebase.google.com/docs/auth/admin/custom-claims#defining_roles_via_firebase_functions_on_user_creation).
+
+In order to do that, I need a backend to let Firebase Admin SDK play the role: https://github.com/shinaBR2/shinabr2-world/issues/15
+
+After that, I can come back to this admin site and continue with the basic CRUD features.
 
 
 
