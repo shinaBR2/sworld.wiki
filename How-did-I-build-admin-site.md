@@ -49,4 +49,10 @@ After that, I can come back to this admin site and continue with the basic CRUD 
 Completed! Now time to move on to the admin features.
 
 
+--------
+
+
+Total time: around 8 hours
+
+
 
