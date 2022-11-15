@@ -46,7 +46,7 @@ In order to do that, I need a backend to let Firebase Admin SDK play the role: h
 
 After that, I can come back to this admin site and continue with the basic CRUD features.
 
-
+Completed! Now time to move on to the admin features.
 
 
 
