@@ -28,6 +28,10 @@ List of features:
 - Admin page since I can config which songs can be displayed on the home page
 - Playlist page
 
+The next thing is the main home page for all sites, some inspirational resources:
+- https://codepen.io/kitjenson/pen/gNEvyM
+- https://codepen.io/abehjat/pen/oXMENv
+- https://chrome.google.com/webstore/detail/makoto-shinkais-newtab/ojaookiigngaiipdhccdoaalmjpgpigh
 
 
 
