@@ -3,6 +3,8 @@ Setting up the storybook is just a tech debt, but it is important because:
 - It will boost the UI development time in the future, saving my time to test the UI component
 - It forces my mind to follow my rule of thumb regarding how to write a reactjs UI component.
 
+# Installation
+
 What I actually did is follow the official docs and run exact commands, and of course it will never work as expected.
 
 Storybook official docs: https://storybook.js.org/docs/react/get-started/install
