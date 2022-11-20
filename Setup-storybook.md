@@ -44,6 +44,13 @@ So what I did
 pnpm add -D @storybook/builder-webpack5 @storybook/manager-webpack5
 ```
 
+Then add to the `.storybook/main.js`
+```
+core: {
+  builder: 'webpack5',
+}
+```
+
 Re-run the `storybook` command again and I got this where `XXX` is a package I used in my `core` workspace (in this case is `react-firebase-hooks/firestore`).
 
 ```
