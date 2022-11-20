@@ -64,7 +64,11 @@ Add the extension to the request.
 
 So that means the webpack has some problems with resolve modules in the monorepo structure because the current package here I has no use at all in my UI component. But somewhere else in my `ui` workspace uses that package from the `core` workspace.
 
-
+Here are the links that I have taken a look:
+- https://github.com/vercel/next.js/issues/13197
+- https://stackoverflow.com/questions/60907111/using-tsconfig-paths-webpack-plugin-gives-module-not-found-error-for-fs-and
+- https://storybook.js.org/docs/react/builders/webpack#typescript-module-resolution
+Still not work, to be updated
 
 
 
