@@ -26,6 +26,10 @@ And thanks to [this comment](https://github.com/vercel/turbo/discussions/374#dis
 }
 ```
 
+The next problem when run `pnpm storybook` is the NodeJS issue here: https://stackoverflow.com/questions/69692842/error-message-error0308010cdigital-envelope-routinesunsupported
+
+So I get back to the terminal and `export NODE_OPTIONS=--openssl-legacy-provider`
+
 Now run `pnpm storybook` working.
 
 
