@@ -34,5 +34,40 @@ So I get back to the terminal and `export NODE_OPTIONS=--openssl-legacy-provider
 
 Now run `pnpm storybook` working. Thanks to the community! 🙏 
 
+# Writing stories
+
+Just follow the examples, copy my UI component into a new story and got tons of this error message: `Can't import the named export 'useEffect' from non EcmaScript module (only default export is available)`. For me, [this comment](https://github.com/storybookjs/storybook/issues/16690#issuecomment-971579785) does not resolve the problem but [this](https://github.com/storybookjs/storybook/issues/16690#issuecomment-1102663989) does. It leads to the new page: https://github.com/storybookjs/storybook/blob/next/MIGRATION.md#webpack-5
+
+So what I did
+
+```
+pnpm add -D @storybook/builder-webpack5 @storybook/manager-webpack5
+```
+
+Re-run the `storybook` command again and I got this where `XXX` is a package I used in my `core` workspace (in this case is `react-firebase-hooks/firestore`).
+
+```
+ModuleNotFoundError: Module not found: Error: Can't resolve 'XXX' in 'MY_PROJECT_PATH/packages/core/dist'
+Did you mean 'index.esm.js'?
+BREAKING CHANGE: The request 'XXX' failed to resolve only because it was resolved as fully specified
+(probably because the origin is strict EcmaScript Module, e. g. a module with javascript mimetype, a '*.mjs' file, or a '*.js' file where the package.json contains '"type": "module"').
+The extension in the request is mandatory for it to be fully specified.
+Add the extension to the request.
+```
+
+So that means the webpack has some problems with resolve modules in the monorepo structure because the current package here I has no use at all in my UI component. But somewhere else in my `ui` workspace uses that package from the `core` workspace.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
