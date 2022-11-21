@@ -28,4 +28,22 @@ Steps:
     "vite": "^3.1.0",
   }
   ```
+- Copy below content into new file `.eslintrc.js`
+  ```
+  module.exports = {
+    root: true,
+    extends: ["custom"],
+  };
+  ```
+- And here for the `vite.config.ts`
+  ```
+  import react from "@vitejs/plugin-react";
+  import { defineConfig } from "vite";
+  import { viteCommonjs } from "@originjs/vite-plugin-commonjs";
+
+  // https://github.com/vitejs/vite/issues/5308#issuecomment-1010652389
+  export default defineConfig({
+    plugins: [viteCommonjs(), react()],
+  });
+  ```
 - Back to the root folder run `pnpm install`
