@@ -70,9 +70,34 @@ Here are the links that I have taken a look:
 - https://github.com/vercel/next.js/issues/13197
 - https://stackoverflow.com/questions/60907111/using-tsconfig-paths-webpack-plugin-gives-module-not-found-error-for-fs-and
 - https://storybook.js.org/docs/react/builders/webpack#typescript-module-resolution
-Still not work, to be updated
+Still does not work, to be updated
 
 
+------
+
+# Installation again
+
+I end up with the decision to use the storybook inside the `apps` folder instead of `packages/ui` even though it makes no sense to me. The root cause is storybook used webpack internally and webpack has some problems with pnpm and monorepo structure, so I want to try to vite. Here is an example from turborepo: https://github.com/vercel/turbo/blob/main/examples/design-system/apps/docs/package.json
+
+Follow the [my docs](https://github.com/shinaBR2/shinabr2-world/wiki/How-to-add-new-workspace-from-scratch) to setup a new workspace inside the `apps` folder.
+
+I ran through the above process again and of course, the initialization won't easily work.
+
+The first error I encountered is `Failed to resolve import "@storybook/preview-web"` when try to run `pnpm storybook` and I ended up with the solution from [this comment](https://github.com/storybookjs/builder-vite/issues/423#issuecomment-1172985938), basically manually install below packages
+
+```
+"@storybook/preview-web": "6.5.9",
+"@storybook/addon-docs": "6.5.9",
+"@storybook/client-api": "6.5.9",
+"@storybook/addon-backgrounds": "6.5.9",
+"@storybook/addon-measure": "6.5.9",
+"@storybook/addon-outline": "6.5.9",
+"@storybook/channel-postmessage": "6.5.9",
+"@storybook/channel-websocket": "6.5.9",
+"@storybook/addons": "6.5.9",
+```
+
+The next error was `Failed to fetch dynamically imported module: http://localhost:6006/stories/Introduction.stories.mdx?import` which is the root cause is maybe related to `.mdx` extension. So I just rename the file `Introduction.stories.mdx` to something not supported by storybook and it worked. Finally I can see the default Button view from the official docs of storybook 🙏 🎉🎉🎉 
 
 
 
