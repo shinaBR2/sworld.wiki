@@ -12,6 +12,8 @@ Storybook official docs: https://storybook.js.org/docs/react/get-started/install
 There are two problem here: I am using monorepo and pnpm.
 So is what I actually did, thanks to [this comment](https://github.com/storybookjs/storybook/issues/12995#issuecomment-813630999)
 
+**Important!** if it asked "Do you want to run the 'eslintPlugin' migration on your project?" choose **NO**.
+
 ```
 cd packages/ui             # this is my current UI workspace
 pnpx sb init -s            # Init only
