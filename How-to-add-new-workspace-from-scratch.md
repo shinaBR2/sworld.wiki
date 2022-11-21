@@ -7,6 +7,7 @@ The current build tool for all workspaces inside the `apps` folder is Vite, so I
 Steps:
 - Create a new folder in `apps` and `cd` into it
 - Run `pnpm init` to create a new package.json file, review it
+- Update the `name` field of the new created package.json file
 - Review the code below, and copy and paste this into new created package.json file, depends on the purpose of the new workspace, keep only needed packages
   ```
   "dependencies": {
@@ -28,7 +29,7 @@ Steps:
     "vite": "^3.1.0",
   }
   ```
-- Copy below content into new file `.eslintrc.js`
+- Copy the below content into a new file `.eslintrc.js`
   ```
   module.exports = {
     root: true,
