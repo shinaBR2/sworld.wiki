@@ -99,7 +99,11 @@ The first error I encountered is `Failed to resolve import "@storybook/preview-w
 
 The next error was `Failed to fetch dynamically imported module: http://localhost:6006/stories/Introduction.stories.mdx?import` which is the root cause is maybe related to `.mdx` extension. So I just rename the file `Introduction.stories.mdx` to something not supported by storybook and it worked. Finally I can see the default Button view from the official docs of storybook 🙏 🎉🎉🎉 
 
+# Writing stories
 
+I tried to write a simple story again and still got the issue `Failed to fetch dynamically imported module`. My bad, I forget to build the `ui` workspace first.
+
+Finally, it works! Now I can see my component in the `ui` workspace with my storybook 🎉🎉🎉
 
 
 
