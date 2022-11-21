@@ -1,0 +1,31 @@
+The most challenge for this task is all about configurations, package manager, and especially the build tool.
+
+## Apps
+
+The current build tool for all workspaces inside the `apps` folder is Vite, so I will continue with it. There is no official guides for this so I noted this down for myself.
+
+Steps:
+- Create a new folder in `apps` and `cd` into it
+- Run `pnpm init` to create a new package.json file, review it
+- Review the code below, and copy and paste this into new created package.json file, depends on the purpose of the new workspace, keep only needed packages
+  ```
+  "dependencies": {
+    "core": "workspace:*",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "ui": "workspace:*"
+  },
+  "devDependencies": {
+    "@originjs/vite-plugin-commonjs": "^1.0.3",
+    "@types/node": "^18.11.9",
+    "@types/react": "^18.0.25",
+    "@types/react-dom": "^18.0.8",
+    "@vitejs/plugin-react": "^2.1.0",
+    "eslint": "^7.32.0",
+    "eslint-config-custom": "workspace:*",
+    "tsconfig": "workspace:*",
+    "typescript": "^4.8.3",
+    "vite": "^3.1.0",
+  }
+  ```
+- Back to the root folder run `pnpm install`
